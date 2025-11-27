@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body {
+        font: 12px arial;
+        color: #222;
+        text-align: center;
+        padding: 35px;
+    }
+
+    form p span {
+        padding: 0px;
+        margin: 0px;
+    }
+
+    input {
+        font: 12px arial;
+    }
+
+    a {
+        color: #0000ff;
+        text-decoration: none;
+    }
+
+    a:hover {
+        text-decoration: underline;
+    }
+
+    #wrapper,
+    #loginform {
+        margin: 0 auto;
+        padding-bottom: 25px;
+        background: #fff;
+        width: 514px;
+        border: 6px solid #ebebeb;
+        border-radius: 6px;
+    }
+
+    #chatbox {
+        text-align: left;
+        margin: 0 auto;
+        margin-bottom: 5px;
+        padding: 18px;
+        background: #fff;
+        height: 270px;
+        width: 460px;
+        border: 1px solid #ebebeb;
+        overflow: auto;
+        border-radius: 5px;
+    }
+
+    .usermsg {
+        width: 390px;
+        padding: 10px;
+        border: none;
+        background: #fff;
+        resize: none;
+        border-radius: 5px;
+    }
+
+    .button {
+        background-color: rgb(35, 140, 182);
+        padding: 11px 15px;
+        border: none;
+        cursor: pointer;
+        width: 13%;
+        margin-bottom: 10px;
+        opacity: 0.8;
+        border-radius: 5px;
+    }
+
+    #button :hover {
+        background-color: rgb(18, 61, 79);
+        color: white;
+    }
+
+    .welcome {
+        float: left;
+        font-size: 18px;
+        color: teal;
+    }
+
+    .login {
+        float: right;
+        background-color: rgb(35, 140, 182);
+        color: white;
+        padding: 10px 14px;
+        border: none;
+        cursor: pointer;
+        width: 18%;
+        margin-bottom: 10px;
+        opacity: 0.8;
+        border-radius: 5px;
+        font-size: 10px;
+        margin-right: 2px;
+
+    }
+
+    .login:hover {
+        background-color: rgb(110, 196, 230);
+        color: white;
+
+    }
+
+    ul {
+        list-style-type: none;
+    }
+
+    li {
+        display: list-item;
+        text-align: -webkit-match-parent;
+        font-size: 16px;
+
+    }
+</style>
+
+<body>
+    <div id="wrapper">
+        <div id="menu">
+            <p class="welcome">WELCOME CHAT APP<br><br></p>
+            <div id="chatbox">
+                <ul id="messages"></ul>
+            </div>
+        </div>
+
+        <form onsubmit="return sendMessage();">
+            <input type="text" id="message" class="usermsg" placeholder="Text Message" autocomplete="off" />
+            <input type="submit" class="button">
+        </form>
+    </div>
+</body>
+<script type="module" src="app.js"></script>
+
+</html>
